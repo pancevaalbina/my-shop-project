@@ -1,0 +1,10 @@
+// Миксин для карточки
+@mixin card($bg-color: white, $shadow: true) {
+  background-color: $bg-color;
+  border-radius: $border-radius;
+  padding: 20px;
+  
+  @if $shadow {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+}
